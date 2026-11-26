@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: python-relearn
+Version: 0.1.0
+Summary: Python relearning exercises — Week 1
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
+
+# python-relearn
+
+Week 1: Python fundamentals refresher for ML Engineering track.
+
+## Structure
+- `src/` — production code (type-hinted, tested)
+- `tests/` — pytest suite
+- `SESSION_LOG.md` — daily progress log
+
+## Setup
+  ```bash
+  uv sync --dev  # or: pip install -e ".[dev]"
+
+### Quality Gates
+
+ruff check src tests
+mypy src tests
+pytest
+
+### Daily Log
+
+See SESSION_LOG.md

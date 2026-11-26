@@ -10,4 +10,4 @@ htmlcov/
 venv/
 .env
 *.log
-.DS_Store
+.DS_Store.venv/
